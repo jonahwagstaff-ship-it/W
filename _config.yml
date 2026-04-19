@@ -1,0 +1,18 @@
+# GitHub Pages configuration
+title: Jonah Wagstaff | Professional Portfolio
+description: Professional portfolio and resume
+
+# Required for project sites (not user/org sites)
+baseurl: /final
+url: https://jonahwagstaff.github.io
+
+# Source and output directories
+source: .
+destination: ./_site
+
+# Exclude files/directories from processing
+exclude:
+  - node_modules
+  - Gemfile
+  - Gemfile.lock
+  - README.md
